@@ -17,8 +17,7 @@
 
     <ul>
       <li>Email: sarahtelcs@gmail.com</li>
-      <li>Telefon: +45 XX XX XX XX</li>
-      <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+      <li>Telefon: +45 26 28 19 19</li>
     </ul>
   </body>
 </html>
