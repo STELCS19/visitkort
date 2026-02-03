@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Visitkort – Sarah Telcs</title>
+  </head>
+
+  <body>
+    <h1>Sarah Telcs</h1>
+
+    <img src="portrait_500.jpg" alt="Portræt af Sarah Telcs" width="500" />
+
+    <p>Grafisk designer med fokus på visuel identitet, layout og digitale formater.</p>
+
+    <img src="mountains.jpg" alt="Bjerge – et billede der siger noget om mig" width="500" />
+
+    <ul>
+      <li>Email: sarahtelcs@gmail.com</li>
+      <li>Telefon: +45 XX XX XX XX</li>
+      <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+    </ul>
+  </body>
+</html>
